@@ -1,0 +1,862 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>International Women's Day | RPP Infra Projects Limited</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect"fonts.gstatic.com href="https://" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'rpp-purple': '#6B4C9A',
+                        'rpp-pink': '#E91E8C',
+                        'rpp-gold': '#D4AF37',
+                        'rpp-dark': '#2D1B4E',
+                        'rpp-lavender': '#F3EDF7',
+                    },
+                    fontFamily: {
+                        'serif': ['Playfair Display', 'serif'],
+                        'sans': ['Poppins', 'sans-serif'],
+                        'editorial': ['Cormorant Garamond', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        .premium-card {
+            background: linear-gradient(135deg, rgba(255,255,255,0.9) 0%, rgba(255,255,255,0.7) 100%);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255,255,255,0.5);
+        }
+        .glass-effect {
+            background: linear-gradient(135deg, rgba(107,76,154,0.1) 0%, rgba(233,30,140,0.05) 100%);
+            backdrop-filter: blur(10px);
+        }
+        .gold-shimmer {
+            background: linear-gradient(90deg, transparent, rgba(212,175,55,0.3), transparent);
+            background-size: 200% 100%;
+            animation: shimmer 3s infinite;
+        }
+        @keyframes shimmer {
+            0% { background-position: -200% 0; }
+            100% { background-position: 200% 0; }
+        }
+        .float-animation {
+            animation: float 6s ease-in-out infinite;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+        .card-glow:hover {
+            box-shadow: 0 0 40px rgba(212,175,55,0.3), 0 20px 60px rgba(107,76,154,0.2);
+        }
+        .profile-zoom:hover img {
+            transform: scale(1.15);
+        }
+        .text-gradient {
+            background: linear-gradient(135deg, #6B4C9A 0%, #E91E8C 50%, #D4AF37 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .border-gradient {
+            border: 2px solid transparent;
+            background: linear-gradient(white, white) padding-box,
+                        linear-gradient(135deg, #6B4C9A, #E91E8C, #D4AF37) border-box;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon"><i class="fas fa-ribbon"></i></span>
+                <span class="logo-text">RPP Infra</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#history">History</a></li>
+                <li><a href="#heroines">Inspiration</a></li>
+                <li><a href="#team">Team</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <ul class="mobile-nav-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#history">History</a></li>
+            <li><a href="#heroines">Inspiration</a></li>
+            <li><a href="#team">Team</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <div class="hero-shape shape-1"></div>
+            <div class="hero-shape shape-2"></div>
+            <div class="hero-shape shape-3"></div>
+            <div class="hero-particles"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-ornament">
+                <i class="fas fa-dove"></i>
+            </div>
+            <h1 class="hero-title">International Women's Day</h1>
+            <p class="hero-tagline">Honoring the strength, achievements, and transformative power of women across history.</p>
+            <div class="hero-separator">
+                <span></span>
+                <i class="fas fa-ribbon"></i>
+                <span></span>
+            </div>
+            <a href="#history" class="btn btn-primary">Discover the Journey</a>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <span>Explore</span>
+        </div>
+    </section>
+
+    <!-- Historical Timeline Section -->
+    <section class="history-section" id="history">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">The Journey</span>
+                <h2 class="section-title">Timeline of International Women's Day</h2>
+                <p class="section-subtitle">From grassroots movements to global recognition — the remarkable history of women's fight for equality</p>
+            </div>
+            <div class="history-timeline">
+                <div class="history-line"></div>
+                
+                <div class="history-item" data-year="1908">
+                    <div class="history-node">
+                        <span class="year">1908</span>
+                    </div>
+                    <div class="history-card">
+                        <div class="history-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3>15,000 Women March in NYC</h3>
+                        <p>15,000 women march in New York City demanding shorter hours, better pay, and voting rights.</p>
+                    </div>
+                </div>
+                
+                <div class="history-item" data-year="1909">
+                    <div class="history-node">
+                        <span class="year">1909</span>
+                    </div>
+                    <div class="history-card">
+                        <div class="history-icon">
+                            <i class="fas fa-flag-usa"></i>
+                        </div>
+                        <h3>First National Woman's Day</h3>
+                        <p>The first National Woman's Day is observed in the United States.</p>
+                    </div>
+                </div>
+                
+                <div class="history-item" data-year="1910">
+                    <div class="history-node">
+                        <span class="year">1910</span>
+                    </div>
+                    <div class="history-card">
+                        <div class="history-icon">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                        <h3>International Women's Day Proposed</h3>
+                        <p>Clara Zetkin proposes the idea of an international women's day at the International Socialist Women's Conference.</p>
+                    </div>
+                </div>
+                
+                <div class="history-item" data-year="1911">
+                    <div class="history-node">
+                        <span class="year">1911</span>
+                    </div>
+                    <div class="history-card">
+                        <div class="history-icon">
+                            <i class="fas fa-globe-europe"></i>
+                        </div>
+                        <h3>First International Women's Day</h3>
+                        <p>The first International Women's Day is celebrated in Austria, Denmark, Germany, and Switzerland.</p>
+                    </div>
+                </div>
+                
+                <div class="history-item" data-year="1917">
+                    <div class="history-node">
+                        <span class="year">1917</span>
+                    </div>
+                    <div class="history-card">
+                        <div class="history-icon">
+                            <i class="fas fa-hand-holding-heart"></i>
+                        </div>
+                        <h3>Women in Russia Strike</h3>
+                        <p>Women in Russia strike for "Bread and Peace," helping spark the Russian Revolution.</p>
+                    </div>
+                </div>
+                
+                <div class="history-item" data-year="1975">
+                    <div class="history-node">
+                        <span class="year">1975</span>
+                    </div>
+                    <div class="history-card">
+                        <div class="history-icon">
+                            <i class="fas fa-united-nations"></i>
+                        </div>
+                        <h3>UN Recognition</h3>
+                        <p>The United Nations officially recognizes and celebrates International Women's Day.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Heroines Section -->
+    <section class="heroines-section" id="heroines">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Legends</span>
+                <h2 class="section-title">Women Who Changed the World</h2>
+                <p class="section-subtitle">Extraordinary women whose courage, vision, and determination reshaped history</p>
+            </div>
+            <div class="heroines-grid">
+                <div class="heroine-card" data-aos="fade-up">
+                    <div class="heroine-image">
+                        <img src="https://images.unsplash.com/photo-1533613220915-609f661a6fe1?w=400&h=500&fit=crop&crop=face" alt="Marie Curie" onerror="this.src='https://placehold.co/400x500/6B4C9A/FFFFFF?text=MC'">
+                        <div class="heroine-overlay"></div>
+                    </div>
+                    <div class="heroine-badge">
+                        <i class="fas fa-flask"></i>
+                    </div>
+                    <div class="heroine-content">
+                        <h3>Marie Curie</h3>
+                        <span class="heroine-title">Physics & Chemistry Pioneer</span>
+                        <p>Polish-French physicist and chemist who pioneered research on radioactivity. First woman to win a Nobel Prize and the only person to win Nobel Prizes in two different scientific fields.</p>
+                    </div>
+                </div>
+                
+                <div class="heroine-card" data-aos="fade-up" data-aos-delay="1">
+                    <div class="heroine-image">
+                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&h=500&fit=crop&crop=face" alt="Kalpana Chawla" onerror="this.src='https://placehold.co/400x500/E91E8C/FFFFFF?text=KC'">
+                        <div class="heroine-overlay"></div>
+                    </div>
+                    <div class="heroine-badge">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <div class="heroine-content">
+                        <h3>Kalpana Chawla</h3>
+                        <span class="heroine-title">Astronaut & Explorer</span>
+                        <p>Indian-American astronaut and aerospace engineer who became the first woman of Indian origin in space, inspiring generations to pursue science and exploration.</p>
+                    </div>
+                </div>
+                
+                <div class="heroine-card" data-aos="fade-up" data-aos-delay="2">
+                    <div class="heroine-image">
+                        <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=400&h=500&fit=crop&crop=face" alt="Indra Nooyi" onerror="this.src='https://placehold.co/400x500/D4AF37/FFFFFF?text=IN'">
+                        <div class="heroine-overlay"></div>
+                    </div>
+                    <div class="heroine-badge">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <div class="heroine-content">
+                        <h3>Indra Nooyi</h3>
+                        <span class="heroine-title">Business Leader</span>
+                        <p>Former CEO of PepsiCo and one of the most influential global business leaders. Known for visionary leadership and transforming PepsiCo's long-term strategy.</p>
+                    </div>
+                </div>
+                
+                <div class="heroine-card" data-aos="fade-up" data-aos-delay="3">
+                    <div class="heroine-image">
+                        <img src="https://images.unsplash.com/photo-1598550874175-4d0ef436c909?w=400&h=500&fit=crop&crop=face" alt="Arunima Sinha" onerror="this.src='https://placehold.co/400x500/2D1B4E/FFFFFF?text=AS'">
+                        <div class="heroine-overlay"></div>
+                    </div>
+                    <div class="heroine-badge">
+                        <i class="fas fa-mountain"></i>
+                    </div>
+                    <div class="heroine-content">
+                        <h3>Arunima Sinha</h3>
+                        <span class="heroine-title">Mountaineer & Survivor</span>
+                        <p>The first female amputee to climb Mount Everest. Her story of resilience turned tragedy into one of the most powerful achievements in mountaineering history.</p>
+                    </div>
+                </div>
+                
+                <div class="heroine-card" data-aos="fade-up" data-aos-delay="4">
+                    <div class="heroine-image">
+                        <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=400&h=500&fit=crop&crop=face" alt="Kiran Bedi" onerror="this.src='https://placehold.co/400x500/6B4C9A/FFFFFF?text=KB'">
+                        <div class="heroine-overlay"></div>
+                    </div>
+                    <div class="heroine-badge">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <div class="heroine-content">
+                        <h3>Kiran Bedi</h3>
+                        <span class="heroine-title">IPS Officer & Reformer</span>
+                        <p>India's first woman IPS officer, known for pioneering police reforms and dedication to justice and prison reform.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Women of RPP Section - Ultra Premium -->
+    <section class="team-section" id="team" style="background: linear-gradient(135deg, #1a0a2e 0%, #2d1b4e 50%, #3d2660 100%);">
+        <!-- Premium Background Effects -->
+        <div class="absolute inset-0 overflow-hidden" style="pointer-events: none;">
+            <!-- Animated Orbs -->
+            <div class="absolute top-0 left-0 w-full h-full">
+                <div class="absolute top-1/4 left-1/4 w-96 h-96 bg-purple-600/20 rounded-full blur-[120px] animate-pulse"></div>
+                <div class="absolute bottom-1/4 right-1/4 w-80 h-80 bg-pink-500/20 rounded-full blur-[100px] animate-pulse" style="animation-delay: 1s;"></div>
+                <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-amber-500/10 rounded-full blur-[150px] animate-pulse" style="animation-delay: 2s;"></div>
+            </div>
+            <!-- Decorative Lines -->
+            <div class="absolute inset-0" style="background-image: radial-gradient(circle at 1px 1px, rgba(255,255,255,0.03) 1px, transparent 0); background-size: 40px 40px;"></div>
+        </div>
+
+        <div class="container mx-auto px-6 py-24 relative z-10">
+            <!-- Ultra Premium Header -->
+            <div class="text-center mb-20">
+                <div class="inline-flex items-center gap-4 mb-6">
+                    <div class="w-24 h-px bg-gradient-to-r from-transparent to-amber-400"></div>
+                    <span class="text-amber-400 text-sm tracking-[0.4em] uppercase font-semibold" style="letter-spacing: 0.3em;">Our Pride</span>
+                    <div class="w-24 h-px bg-gradient-to-l from-transparent to-amber-400"></div>
+                </div>
+                <h2 class="text-5xl md:text-7xl font-serif text-white mb-6" style="font-family: 'Playfair Display', serif;">
+                    Women of <span class="bg-gradient-to-r from-pink-400 via-purple-400 to-amber-400 bg-clip-text text-transparent" style="background: linear-gradient(135deg, #f472b6, #a78bfa, #fbbf24); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">RPP</span>
+                </h2>
+                <p class="text-white/50 text-lg max-w-2xl mx-auto font-light leading-relaxed">
+                    Celebrating the extraordinary women who power RPP Infra Projects Limited with their talent, dedication, and vision
+                </p>
+                <!-- Decorative Diamond -->
+                <div class="mt-8 flex justify-center">
+                    <div class="w-3 h-3 rotate-45 bg-amber-400"></div>
+                </div>
+            </div>
+
+            <!-- Ultra Premium Cards Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-6">
+                <!-- Card 1 - Bhuvaneshwari -->
+                <div class="group relative" data-aos="fade-up" data-aos-delay="0">
+                    <div class="absolute -inset-0.5 bg-gradient-to-r from-pink-500 via-purple-500 to-amber-500 rounded-2xl opacity-40 blur transition-all duration-700 group-hover:opacity-80 group-hover:blur-xl"></div>
+                    <div class="relative bg-white/10 backdrop-blur-xl rounded-2xl overflow-hidden border border-white/10 transition-all duration-500 group-hover:-translate-y-3 group-hover:shadow-2xl group-hover:shadow-purple-500/30">
+                        <!-- Image Container with Overlay -->
+                        <div class="relative h-80 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1524504388940-b4c7f4c1c5b1?w=400&h=500&fit=crop&crop=face" alt="Bhuvaneshwari" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" onerror="this.src='https://placehold.co/400x500/6B4C9A/FFFFFF?text=BV'">
+                            <!-- Gradient Overlay -->
+                            <div class="absolute inset-0 bg-gradient-to-t from-purple-900/90 via-purple-900/40 to-transparent"></div>
+                            
+                            <!-- Floating Icon Badge -->
+                            <div class="absolute top-4 right-4 w-12 h-12 bg-gradient-to-br from-amber-400 to-pink-500 rounded-xl flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform duration-300" style="box-shadow: 0 10px 30px rgba(251, 191, 36, 0.4);">
+                                <i class="fas fa-hard-hat text-white text-lg"></i>
+                            </div>
+                            
+                            <!-- Department Tag -->
+                            <div class="absolute bottom-4 left-4">
+                                <span class="px-4 py-1.5 bg-white/20 backdrop-blur-md rounded-full text-xs text-white uppercase tracking-wider font-medium border border-white/20">Engineering</span>
+                            </div>
+                            
+                            <!-- Shine Effect -->
+                            <div class="absolute inset-0 bg-gradient-to-r from-transparent via-white/10 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-1000"></div>
+                        </div>
+                        
+                        <!-- Content -->
+                        <div class="p-5 relative">
+                            <!-- Animated Line -->
+                            <div class="absolute top-0 left-1/2 -translate-x-1/2 w-0 group-hover:w-20 h-0.5 bg-gradient-to-r from-pink-500 to-amber-400 transition-all duration-500"></div>
+                            
+                            <h3 class="text-xl font-bold text-white mb-2 group-hover:text-amber-300 transition-colors" style="font-family: 'Playfair Display', serif;">Bhuvaneshwari</h3>
+                            <p class="text-white/60 text-sm leading-relaxed">Your leadership and technical excellence drive project quality and innovation.</p>
+                            
+                            <!-- Role Badge -->
+                            <div class="flex items-center gap-2 mt-4 pt-4 border-t border-white/10">
+                                <div class="w-8 h-8 rounded-full bg-gradient-to-br from-purple-500/30 to-pink-500/30 flex items-center justify-center">
+                                    <i class="fas fa-star text-amber-400 text-xs"></i>
+                                </div>
+                                <span class="text-xs text-white/40 uppercase tracking-wider">Team Lead</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 - Nandhini -->
+                <div class="group relative" data-aos="fade-up" data-aos-delay="1">
+                    <div class="absolute -inset-0.5 bg-gradient-to-r from-amber-500 via-pink-500 to-purple-500 rounded-2xl opacity-40 blur transition-all duration-700 group-hover:opacity-80 group-hover:blur-xl"></div>
+                    <div class="relative bg-white/10 backdrop-blur-xl rounded-2xl overflow-hidden border border-white/10 transition-all duration-500 group-hover:-translate-y-3 group-hover:shadow-2xl group-hover:shadow-pink-500/30">
+                        <div class="relative h-80 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1524504388940-b4c7f4c1c5b1?w=400&h=500&fit=crop&crop=face" alt="Nandhini" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" onerror="this.src='https://placehold.co/400x500/E91E8C/FFFFFF?text=ND'">
+                            <div class="absolute inset-0 bg-gradient-to-t from-purple-900/90 via-purple-900/40 to-transparent"></div>
+                            <div class="absolute top-4 right-4 w-12 h-12 bg-gradient-to-br from-pink-500 to-purple-500 rounded-xl flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform duration-300" style="box-shadow: 0 10px 30px rgba(236, 72, 153, 0.4);">
+                                <i class="fas fa-cogs text-white text-lg"></i>
+                            </div>
+                            <div class="absolute bottom-4 left-4">
+                                <span class="px-4 py-1.5 bg-white/20 backdrop-blur-md rounded-full text-xs text-white uppercase tracking-wider font-medium border border-white/20">Operations</span>
+                            </div>
+                            <div class="absolute inset-0 bg-gradient-to-r from-transparent via-white/10 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-1000"></div>
+                        </div>
+                        <div class="p-5 relative">
+                            <div class="absolute top-0 left-1/2 -translate-x-1/2 w-0 group-hover:w-20 h-0.5 bg-gradient-to-r from-amber-500 to-pink-500 transition-all duration-500"></div>
+                            <h3 class="text-xl font-bold text-white mb-2 group-hover:text-pink-300 transition-colors" style="font-family: 'Playfair Display', serif;">Nandhini</h3>
+                            <p class="text-white/60 text-sm leading-relaxed">Steady leadership ensuring seamless project execution and delivery.</p>
+                            <div class="flex items-center gap-2 mt-4 pt-4 border-t border-white/10">
+                                <div class="w-8 h-8 rounded-full bg-gradient-to-br from-pink-500/30 to-purple-500/30 flex items-center justify-center">
+                                    <i class="fas fa-bolt text-pink-400 text-xs"></i>
+                                </div>
+                                <span class="text-xs text-white/40 uppercase tracking-wider">Operations Lead</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 - Priyadharishini -->
+                <div class="group relative" data-aos="fade-up" data-aos-delay="2">
+                    <div class="absolute -inset-0.5 bg-gradient-to-r from-purple-500 via-amber-500 to-pink-500 rounded-2xl opacity-40 blur transition-all duration-700 group-hover:opacity-80 group-hover:blur-xl"></div>
+                    <div class="relative bg-white/10 backdrop-blur-xl rounded-2xl overflow-hidden border border-white/10 transition-all duration-500 group-hover:-translate-y-3 group-hover:shadow-2xl group-hover:shadow-amber-500/30">
+                        <div class="relative h-80 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1524504388940-b4c7f4c1c5b1?w=400&h=500&fit=crop&crop=face" alt="Priyadharishini" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" onerror="this.src='https://placehold.co/400x500/D4AF37/FFFFFF?text=PD'">
+                            <div class="absolute inset-0 bg-gradient-to-t from-purple-900/90 via-purple-900/40 to-transparent"></div>
+                            <div class="absolute top-4 right-4 w-12 h-12 bg-gradient-to-br from-amber-400 to-pink-500 rounded-xl flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform duration-300" style="box-shadow: 0 10px 30px rgba(251, 191, 36, 0.4);">
+                                <i class="fas fa-users text-white text-lg"></i>
+                            </div>
+                            <div class="absolute bottom-4 left-4">
+                                <span class="px-4 py-1.5 bg-white/20 backdrop-blur-md rounded-full text-xs text-white uppercase tracking-wider font-medium border border-white/20">HR</span>
+                            </div>
+                            <div class="absolute inset-0 bg-gradient-to-r from-transparent via-white/10 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-1000"></div>
+                        </div>
+                        <div class="p-5 relative">
+                            <div class="absolute top-0 left-1/2 -translate-x-1/2 w-0 group-hover:w-20 h-0.5 bg-gradient-to-r from-purple-500 to-amber-500 transition-all duration-500"></div>
+                            <h3 class="text-xl font-bold text-white mb-2 group-hover:text-amber-300 transition-colors" style="font-family: 'Playfair Display', serif;">Priyadharishini</h3>
+                            <p class="text-white/60 text-sm leading-relaxed">People-focused strategist enriching workplace culture and teamwork.</p>
+                            <div class="flex items-center gap-2 mt-4 pt-4 border-t border-white/10">
+                                <div class="w-8 h-8 rounded-full bg-gradient-to-br from-amber-500/30 to-pink-500/30 flex items-center justify-center">
+                                    <i class="fas fa-heart text-amber-400 text-xs"></i>
+                                </div>
+                                <span class="text-xs text-white/40 uppercase tracking-wider">HR Head</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4 - Brindha -->
+                <div class="group relative" data-aos="fade-up" data-aos-delay="3">
+                    <div class="absolute -inset-0.5 bg-gradient-to-r from-pink-500 via-amber-500 to-purple-500 rounded-2xl opacity-40 blur transition-all duration-700 group-hover:opacity-80 group-hover:blur-xl"></div>
+                    <div class="relative bg-white/10 backdrop-blur-xl rounded-2xl overflow-hidden border border-white/10 transition-all duration-500 group-hover:-translate-y-3 group-hover:shadow-2xl group-hover:shadow-purple-500/30">
+                        <div class="relative h-80 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1524504388940-b4c7f4c1c5b1?w=400&h=500&fit=crop&crop=face" alt="Brindha" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" onerror="this.src='https://placehold.co/400x500/2D1B4E/FFFFFF?text=BR'">
+                            <div class="absolute inset-0 bg-gradient-to-t from-purple-900/90 via-purple-900/40 to-transparent"></div>
+                            <div class="absolute top-4 right-4 w-12 h-12 bg-gradient-to-br from-purple-500 to-amber-400 rounded-xl flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform duration-300" style="box-shadow: 0 10px 30px rgba(167, 139, 250, 0.4);">
+                                <i class="fas fa-laptop-code text-white text-lg"></i>
+                            </div>
+                            <div class="absolute bottom-4 left-4">
+                                <span class="px-4 py-1.5 bg-white/20 backdrop-blur-md rounded-full text-xs text-white uppercase tracking-wider font-medium border border-white/20">IT</span>
+                            </div>
+                            <div class="absolute inset-0 bg-gradient-to-r from-transparent via-white/10 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-1000"></div>
+                        </div>
+                        <div class="p-5 relative">
+                            <div class="absolute top-0 left-1/2 -translate-x-1/2 w-0 group-hover:w-20 h-0.5 bg-gradient-to-r from-pink-500 to-amber-500 transition-all duration-500"></div>
+                            <h3 class="text-xl font-bold text-white mb-2 group-hover:text-purple-300 transition-colors" style="font-family: 'Playfair Display', serif;">Brindha</h3>
+                            <p class="text-white/60 text-sm leading-relaxed">Tech innovator driving digital transformation and reliability.</p>
+                            <div class="flex items-center gap-2 mt-4 pt-4 border-t border-white/10">
+                                <div class="w-8 h-8 rounded-full bg-gradient-to-br from-purple-500/30 to-amber-500/30 flex items-center justify-center">
+                                    <i class="fas fa-code text-purple-400 text-xs"></i>
+                                </div>
+                                <span class="text-xs text-white/40 uppercase tracking-wider">Tech Lead</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 5 - Renuka -->
+                <div class="group relative" data-aos="fade-up" data-aos-delay="4">
+                    <div class="absolute -inset-0.5 bg-gradient-to-r from-amber-500 via-purple-500 to-pink-500 rounded-2xl opacity-40 blur transition-all duration-700 group-hover:opacity-80 group-hover:blur-xl"></div>
+                    <div class="relative bg-white/10 backdrop-blur-xl rounded-2xl overflow-hidden border border-white/10 transition-all duration-500 group-hover:-translate-y-3 group-hover:shadow-2xl group-hover:shadow-pink-500/30">
+                        <div class="relative h-80 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1524504388940-b4c7f4c1c5b1?w=400&h=500&fit=crop&crop=face" alt="Renuka" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" onerror="this.src='https://placehold.co/400x500/6B4C9A/FFFFFF?text=RK'">
+                            <div class="absolute inset-0 bg-gradient-to-t from-purple-900/90 via-purple-900/40 to-transparent"></div>
+                            <div class="absolute top-4 right-4 w-12 h-12 bg-gradient-to-br from-pink-500 to-purple-500 rounded-xl flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform duration-300" style="box-shadow: 0 10px 30px rgba(236, 72, 153, 0.4);">
+                                <i class="fas fa-chart-line text-white text-lg"></i>
+                            </div>
+                            <div class="absolute bottom-4 left-4">
+                                <span class="px-4 py-1.5 bg-white/20 backdrop-blur-md rounded-full text-xs text-white uppercase tracking-wider font-medium border border-white/20">Finance</span>
+                            </div>
+                            <div class="absolute inset-0 bg-gradient-to-r from-transparent via-white/10 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-1000"></div>
+                        </div>
+                        <div class="p-5 relative">
+                            <div class="absolute top-0 left-1/2 -translate-x-1/2 w-0 group-hover:w-20 h-0.5 bg-gradient-to-r from-amber-500 to-purple-500 transition-all duration-500"></div>
+                            <h3 class="text-xl font-bold text-white mb-2 group-hover:text-pink-300 transition-colors" style="font-family: 'Playfair Display', serif;">Renuka</h3>
+                            <p class="text-white/60 text-sm leading-relaxed">Financial strategy and governance with a calm, analytical approach.</p>
+                            <div class="flex items-center gap-2 mt-4 pt-4 border-t border-white/10">
+                                <div class="w-8 h-8 rounded-full bg-gradient-to-br from-amber-500/30 to-purple-500/30 flex items-center justify-center">
+                                    <i class="fas fa-coins text-amber-400 text-xs"></i>
+                                </div>
+                                <span class="text-xs text-white/40 uppercase tracking-wider">Finance Head</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 6 - Niveditha -->
+                <div class="group relative" data-aos="fade-up" data-aos-delay="5">
+                    <div class="absolute -inset-0.5 bg-gradient-to-r from-purple-500 via-pink-500 to-amber-500 rounded-2xl opacity-40 blur transition-all duration-700 group-hover:opacity-80 group-hover:blur-xl"></div>
+                    <div class="relative bg-white/10 backdrop-blur-xl rounded-2xl overflow-hidden border border-white/10 transition-all duration-500 group-hover:-translate-y-3 group-hover:shadow-2xl group-hover:shadow-amber-500/30">
+                        <div class="relative h-80 overflow-hidden">
+                            <img src="assets/images/Aakash.jpeg" alt="Niveditha" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" onerror="this.src='https://placehold.co/400x500/E91E8C/FFFFFF?text=NV'">
+                            <div class="absolute inset-0 bg-gradient-to-t from-purple-900/90 via-purple-900/40 to-transparent"></div>
+                            <div class="absolute top-4 right-4 w-12 h-12 bg-gradient-to-br from-purple-500 to-pink-500 rounded-xl flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform duration-300" style="box-shadow: 0 10px 30px rgba(167, 139, 250, 0.4);">
+                                <i class="fas fa-palette text-white text-lg"></i>
+                            </div>
+                            <div class="absolute bottom-4 left-4">
+                                <span class="px-4 py-1.5 bg-white/20 backdrop-blur-md rounded-full text-xs text-white uppercase tracking-wider font-medium border border-white/20">Accounts Team</span>
+                            </div>
+                            <div class="absolute inset-0 bg-gradient-to-r from-transparent via-white/10 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-1000"></div>
+                        </div>
+                        <div class="p-5 relative">
+                            <div class="absolute top-0 left-1/2 -translate-x-1/2 w-0 group-hover:w-20 h-0.5 bg-gradient-to-r from-purple-500 to-pink-500 transition-all duration-500"></div>
+                            <h3 class="text-xl font-bold text-white mb-2 group-hover:text-purple-300 transition-colors" style="font-family: 'Playfair Display', serif;">Niveditha</h3>
+                            <p class="text-white/60 text-sm leading-relaxed">Brand storyteller shaping our market presence with creativity.</p>
+                            <div class="flex items-center gap-2 mt-4 pt-4 border-t border-white/10">
+                                <div class="w-8 h-8 rounded-full bg-gradient-to-br from-pink-500/30 to-amber-500/30 flex items-center justify-center">
+                                    <i class="fas fa-eye text-pink-400 text-xs"></i>
+                                </div>
+                                <span class="text-xs text-white/40 uppercase tracking-wider">Accounts Team</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 7 - Jeevitha -->
+                <div class="group relative" data-aos="fade-up" data-aos-delay="6">
+                    <div class="absolute -inset-0.5 bg-gradient-to-r from-pink-500 via-amber-500 to-purple-500 rounded-2xl opacity-40 blur transition-all duration-700 group-hover:opacity-80 group-hover:blur-xl"></div>
+                    <div class="relative bg-white/10 backdrop-blur-xl rounded-2xl overflow-hidden border border-white/10 transition-all duration-500 group-hover:-translate-y-3 group-hover:shadow-2xl group-hover:shadow-purple-500/30">
+                        <div class="relative h-80 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1524504388940-b4c7f4c1c5b1?w=400&h=500&fit=crop&crop=face" alt="Jeevitha" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" onerror="this.src='https://placehold.co/400x500/D4AF37/FFFFFF?text=JV'">
+                            <div class="absolute inset-0 bg-gradient-to-t from-purple-900/90 via-purple-900/40 to-transparent"></div>
+                            <div class="absolute top-4 right-4 w-12 h-12 bg-gradient-to-br from-amber-400 to-pink-500 rounded-xl flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform duration-300" style="box-shadow: 0 10px 30px rgba(251, 191, 36, 0.4);">
+                                <i class="fas fa-balance-scale text-white text-lg"></i>
+                            </div>
+                            <div class="absolute bottom-4 left-4">
+                                <span class="px-4 py-1.5 bg-white/20 backdrop-blur-md rounded-full text-xs text-white uppercase tracking-wider font-medium border border-white/20">Legal</span>
+                            </div>
+                            <div class="absolute inset-0 bg-gradient-to-r from-transparent via-white/10 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-1000"></div>
+                        </div>
+                        <div class="p-5 relative">
+                            <div class="absolute top-0 left-1/2 -translate-x-1/2 w-0 group-hover:w-20 h-0.5 bg-gradient-to-r from-pink-500 to-amber-500 transition-all duration-500"></div>
+                            <h3 class="text-xl font-bold text-white mb-2 group-hover:text-amber-300 transition-colors" style="font-family: 'Playfair Display', serif;">Jeevitha</h3>
+                            <p class="text-white/60 text-sm leading-relaxed">Compliance and governance advocate ensuring ethical excellence.</p>
+                            <div class="flex items-center gap-2 mt-4 pt-4 border-t border-white/10">
+                                <div class="w-8 h-8 rounded-full bg-gradient-to-br from-amber-500/30 to-pink-500/30 flex items-center justify-center">
+                                    <i class="fas fa-shield-alt text-amber-400 text-xs"></i>
+                                </div>
+                                <span class="text-xs text-white/40 uppercase tracking-wider">Legal Advisor</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 8 - Sandhiya -->
+                <div class="group relative" data-aos="fade-up" data-aos-delay="7">
+                    <div class="absolute -inset-0.5 bg-gradient-to-r from-amber-500 via-purple-500 to-pink-500 rounded-2xl opacity-40 blur transition-all duration-700 group-hover:opacity-80 group-hover:blur-xl"></div>
+                    <div class="relative bg-white/10 backdrop-blur-xl rounded-2xl overflow-hidden border border-white/10 transition-all duration-500 group-hover:-translate-y-3 group-hover:shadow-2xl group-hover:shadow-pink-500/30">
+                        <div class="relative h-80 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1524504388940-b4c7f4c1c5b1?w=400&h=500&fit=crop&crop=face" alt="Sandhiya" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" onerror="this.src='https://placehold.co/400x500/2D1B4E/FFFFFF?text=SD'">
+                            <div class="absolute inset-0 bg-gradient-to-t from-purple-900/90 via-purple-900/40 to-transparent"></div>
+                            <div class="absolute top-4 right-4 w-12 h-12 bg-gradient-to-br from-pink-500 to-amber-400 rounded-xl flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform duration-300" style="box-shadow: 0 10px 30px rgba(236, 72, 153, 0.4);">
+                                <i class="fas fa-shopping-cart text-white text-lg"></i>
+                            </div>
+                            <div class="absolute bottom-4 left-4">
+                                <span class="px-4 py-1.5 bg-white/20 backdrop-blur-md rounded-full text-xs text-white uppercase tracking-wider font-medium border border-white/20">Procurement</span>
+                            </div>
+                            <div class="absolute inset-0 bg-gradient-to-r from-transparent via-white/10 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-1000"></div>
+                        </div>
+                        <div class="p-5 relative">
+                            <div class="absolute top-0 left-1/2 -translate-x-1/2 w-0 group-hover:w-20 h-0.5 bg-gradient-to-r from-amber-500 to-pink-500 transition-all duration-500"></div>
+                            <h3 class="text-xl font-bold text-white mb-2 group-hover:text-pink-300 transition-colors" style="font-family: 'Playfair Display', serif;">Sandhiya</h3>
+                            <p class="text-white/60 text-sm leading-relaxed">Strategic sourcing and supplier engagement excellence.</p>
+                            <div class="flex items-center gap-2 mt-4 pt-4 border-t border-white/10">
+                                <div class="w-8 h-8 rounded-full bg-gradient-to-br from-pink-500/30 to-amber-500/30 flex items-center justify-center">
+                                    <i class="fas fa-handshake text-pink-400 text-xs"></i>
+                                </div>
+                                <span class="text-xs text-white/40 uppercase tracking-wider">Procurement Lead</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 9 - Samanthi -->
+                <div class="group relative" data-aos="fade-up" data-aos-delay="8">
+                    <div class="absolute -inset-0.5 bg-gradient-to-r from-purple-500 via-pink-500 to-amber-500 rounded-2xl opacity-40 blur transition-all duration-700 group-hover:opacity-80 group-hover:blur-xl"></div>
+                    <div class="relative bg-white/10 backdrop-blur-xl rounded-2xl overflow-hidden border border-white/10 transition-all duration-500 group-hover:-translate-y-3 group-hover:shadow-2xl group-hover:shadow-amber-500/30">
+                        <div class="relative h-80 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1524504388940-b4c7f4c1c5b1?w=400&h=500&fit=crop&crop=face" alt="Samanthi" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" onerror="this.src='https://placehold.co/400x500/6B4C9A/FFFFFF?text=SM'">
+                            <div class="absolute inset-0 bg-gradient-to-t from-purple-900/90 via-purple-900/40 to-transparent"></div>
+                            <div class="absolute top-4 right-4 w-12 h-12 bg-gradient-to-br from-amber-400 to-purple-500 rounded-xl flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform duration-300" style="box-shadow: 0 10px 30px rgba(251, 191, 36, 0.4);">
+                                <i class="fas fa-handshake text-white text-lg"></i>
+                            </div>
+                            <div class="absolute bottom-4 left-4">
+                                <span class="px-4 py-1.5 bg-white/20 backdrop-blur-md rounded-full text-xs text-white uppercase tracking-wider font-medium border border-white/20">Sales</span>
+                            </div>
+                            <div class="absolute inset-0 bg-gradient-to-r from-transparent via-white/10 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-1000"></div>
+                        </div>
+                        <div class="p-5 relative">
+                            <div class="absolute top-0 left-1/2 -translate-x-1/2 w-0 group-hover:w-20 h-0.5 bg-gradient-to-r from-purple-500 to-amber-500 transition-all duration-500"></div>
+                            <h3 class="text-xl font-bold text-white mb-2 group-hover:text-amber-300 transition-colors" style="font-family: 'Playfair Display', serif;">Samanthi</h3>
+                            <p class="text-white/60 text-sm leading-relaxed">Customer relationship expert driving growth and partnerships.</p>
+                            <div class="flex items-center gap-2 mt-4 pt-4 border-t border-white/10">
+                                <div class="w-8 h-8 rounded-full bg-gradient-to-br from-purple-500/30 to-pink-500/30 flex items-center justify-center">
+                                    <i class="fas fa-trophy text-purple-400 text-xs"></i>
+                                </div>
+                                <span class="text-xs text-white/40 uppercase tracking-wider">Sales Lead</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 10 - Laatha -->
+                <div class="group relative" data-aos="fade-up" data-aos-delay="9">
+                    <div class="absolute -inset-0.5 bg-gradient-to-r from-pink-500 via-purple-500 to-amber-500 rounded-2xl opacity-40 blur transition-all duration-700 group-hover:opacity-80 group-hover:blur-xl"></div>
+                    <div class="relative bg-white/10 backdrop-blur-xl rounded-2xl overflow-hidden border border-white/10 transition-all duration-500 group-hover:-translate-y-3 group-hover:shadow-2xl group-hover:shadow-purple-500/30">
+                        <div class="relative h-80 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1524504388940-b4c7f4c1c5b1?w=400&h=500&fit=crop&crop=face" alt="Laatha" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" onerror="this.src='https://placehold.co/400x500/E91E8C/FFFFFF?text=LT'">
+                            <div class="absolute inset-0 bg-gradient-to-t from-purple-900/90 via-purple-900/40 to-transparent"></div>
+                            <div class="absolute top-4 right-4 w-12 h-12 bg-gradient-to-br from-purple-500 to-pink-500 rounded-xl flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform duration-300" style="box-shadow: 0 10px 30px rgba(167, 139, 250, 0.4);">
+                                <i class="fas fa-bullhorn text-white text-lg"></i>
+                            </div>
+                            <div class="absolute bottom-4 left-4">
+                                <span class="px-4 py-1.5 bg-white/20 backdrop-blur-md rounded-full text-xs text-white uppercase tracking-wider font-medium border border-white/20">Corporate Affairs</span>
+                            </div>
+                            <div class="absolute inset-0 bg-gradient-to-r from-transparent via-white/10 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-1000"></div>
+                        </div>
+                        <div class="p-5 relative">
+                            <div class="absolute top-0 left-1/2 -translate-x-1/2 w-0 group-hover:w-20 h-0.5 bg-gradient-to-r from-pink-500 to-purple-500 transition-all duration-500"></div>
+                            <h3 class="text-xl font-bold text-white mb-2 group-hover:text-purple-300 transition-colors" style="font-family: 'Playfair Display', serif;">Laatha</h3>
+                            <p class="text-white/60 text-sm leading-relaxed">Strategic liaison and corporate communications with impact.</p>
+                            <div class="flex items-center gap-2 mt-4 pt-4 border-t border-white/10">
+                                <div class="w-8 h-8 rounded-full bg-gradient-to-br from-pink-500/30 to-purple-500/30 flex items-center justify-center">
+                                    <i class="fas fa-megaphone text-pink-400 text-xs"></i>
+                                </div>
+                                <span class="text-xs text-white/40 uppercase tracking-wider">Corporate Head</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Premium Decorator -->
+            <div class="mt-20 text-center">
+                <div class="inline-flex items-center gap-6">
+                    <div class="w-32 h-px bg-gradient-to-r from-transparent to-amber-400/50"></div>
+                    <div class="w-4 h-4 rotate-45 bg-amber-400 animate-pulse"></div>
+                    <i class="fas fa-gem text-amber-400 text-2xl"></i>
+                    <div class="w-4 h-4 rotate-45 bg-pink-400 animate-pulse" style="animation-delay: 0.5s;"></div>
+                    <div class="w-32 h-px bg-gradient-to-l from-transparent to-purple-400/50"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Inspirational Quotes -->
+    <section class="quotes-section" id="quotes">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Wisdom</span>
+                <h2 class="section-title">Words of Empowerment</h2>
+            </div>
+            <div class="quotes-carousel">
+                <div class="quotes-track" id="quotesTrack">
+                    <div class="quote-slide">
+                        <blockquote>
+                            <i class="fas fa-quote-left"></i>
+                            There is no limit to what we, as women, can accomplish.
+                            <i class="fas fa-quote-right"></i>
+                        </blockquote>
+                        <cite>— Helen Reagan</cite>
+                    </div>
+                    <div class="quote-slide">
+                        <blockquote>
+                            <i class="fas fa-quote-left"></i>
+                            Empowered women empower the world.
+                            <i class="fas fa-quote-right"></i>
+                        </blockquote>
+                        <cite>— Unknown</cite>
+                    </div>
+                    <div class="quote-slide">
+                        <blockquote>
+                            <i class="fas fa-quote-left"></i>
+                            She believed she could, so she did.
+                            <i class="fas fa-quote-right"></i>
+                        </blockquote>
+                        <cite>— R. Ingermanson</cite>
+                    </div>
+                    <div class="quote-slide">
+                        <blockquote>
+                            <i class="fas fa-quote-left"></i>
+                            Women are the real architects of society.
+                            <i class="fas fa-quote-right"></i>
+                        </blockquote>
+                        <cite>— Harriet Beecher Stowe</cite>
+                    </div>
+                    <div class="quote-slide">
+                        <blockquote>
+                            <i class="fas fa-quote-left"></i>
+                            A woman is like a tea bag—you never know how strong she is until she gets in hot water.
+                            <i class="fas fa-quote-right"></i>
+                        </blockquote>
+                        <cite>— Eleanor Roosevelt</cite>
+                    </div>
+                </div>
+                <div class="quotes-dots" id="quotesDots"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Celebration Gallery -->
+    <section class="gallery-section" id="gallery">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Memories</span>
+                <h2 class="section-title">Celebration Gallery</h2>
+                <p class="section-subtitle">Capturing moments of joy, inspiration, and togetherness</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=600&h=400&fit=crop" alt="Women's Day Celebration" onerror="this.src='https://placehold.co/600x400/6B4C9A/FFFFFF?text=Celebration'">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=600&h=400&fit=crop" alt="Women Team Building" onerror="this.src='https://placehold.co/600x400/E91E8C/FFFFFF?text=Team+Building'">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1517438322307-e67111335449?w=600&h=400&fit=crop" alt="Women in Leadership" onerror="this.src='https://placehold.co/600x400/D4AF37/FFFFFF?text=Leadership'">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?w=600&h=400&fit=crop" alt="Award Ceremony" onerror="this.src='https://placehold.co/600x400/2D1B4E/FFFFFF?text=Award+Ceremony'">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=600&h=400&fit=crop" alt="Professional Women" onerror="this.src='https://placehold.co/600x400/6B4C9A/FFFFFF?text=Professionals'">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?w=600&h=400&fit=crop" alt="Group Discussion" onerror="this.src='https://placehold.co/600x400/E91E8C/FFFFFF?text=Discussion'">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1526318896980-cf78c088247c?w=600&h=400&fit=crop" alt="Women Success" onerror="this.src='https://placehold.co/600x400/D4AF37/FFFFFF?text=Success'">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=600&h=400&fit=crop" alt="Inspiration" onerror="this.src='https://placehold.co/600x400/2D1B4E/FFFFFF?text=Inspiration'">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=600&h=400&fit=crop" alt="Women Empowerment" onerror="this.src='https://placehold.co/600x400/6B4C9A/FFFFFF?text=Empowerment'">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?w=600&h=400&fit=crop" alt="Event Celebration" onerror="this.src='https://placehold.co/600x400/E91E8C/FFFFFF?text=Event'">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1501281668745-f7f57925c3b4?w=600&h=400&fit=crop" alt="Team Photo" onerror="this.src='https://placehold.co/600x400/D4AF37/FFFFFF?text=Team+Photo'">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=600&h=400&fit=crop" alt="Unity" onerror="this.src='https://placehold.co/600x400/2D1B4E/FFFFFF?text=Unity'">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightboxClose">
+            <i class="fas fa-times"></i>
+        </button>
+        <img src="" alt="Gallery Image" id="lightboxImage">
+    </div>
+
+    <!-- Appreciation Section -->
+    <section class="appreciation-section">
+        <div class="container">
+            <div class="appreciation-content">
+                <div class="appreciation-icon">
+                    <i class="fas fa-ribbon"></i>
+                </div>
+                <h2 class="appreciation-title">Thank You</h2>
+                <p class="appreciation-text">
+                    To every woman at RPP Infra Projects Limited – thank you for your unwavering dedication, 
+                    your remarkable strength, and your invaluable contributions. You are the backbone of our 
+                    organization, the architects of our success, and the inspiration behind our achievements.
+                </p>
+                <p class="appreciation-text">
+                    Your resilience, intelligence, and creativity continue to drive us forward. Today and 
+                    every day, we celebrate you.
+                </p>
+                <div class="appreciation-signature">
+                    <span>— RPP Infra Projects Limited</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-greeting">
+                    <i class="fas fa-heart"></i>
+                    <span>Happy Women's Day</span>
+                </div>
+                <h3 class="footer-company">RPP Infra Projects Limited</h3>
+                <p class="footer-copyright">© 2026 RPP Infra Projects Limited. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
